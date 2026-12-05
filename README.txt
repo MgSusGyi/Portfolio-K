@@ -1,10 +1,19 @@
-Khant Kyaw Za portfolio (static site, no build step)
+Khant Kyaw Za portfolio — static site for Vercel
 
-Deploy on Vercel
-1. Go to vercel.com/new and choose "Upload" (or drag this folder in), or push the folder to a GitHub repo and import it.
-2. Framework preset: Other. Build command: leave empty. Output directory: leave empty (the root).
-3. Click Deploy.
+IMPORTANT: Put index.html, vercel.json, and the assets/ folder together at the ROOT of the GitHub repository. Do not upload only index.html, and do not leave the site nested inside another folder.
 
-Or with the CLI: run "npx vercel" inside this folder, then "npx vercel --prod".
+Expected repository layout:
+  index.html
+  vercel.json
+  assets/
+    iphone.jpg
+    matcha.jpg
+    ...
 
-Logos live in assets/logos/ and your photo is assets/khant.png. Replace a file with the same name to change it.
+Vercel settings:
+  Framework preset: Other
+  Root directory: repository root
+  Build command: leave empty
+  Output directory: leave empty (or .)
+
+The page uses root-based /assets/... paths so images load consistently from the deployed site root. Once the full folder is committed and pushed to GitHub, Vercel should redeploy automatically.
