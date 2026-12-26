@@ -1,229 +1,78 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Khant Kyaw Za | Graphic Designer and Web Developer, London</title>
-<meta name="description" content="Portfolio of Khant Kyaw Za, a London graphic designer and web developer. Posters, product visuals and websites.">
-<meta name="theme-color" content="#6EC1F2">
-<meta property="og:title" content="Khant Kyaw Za | Graphic Designer and Web Developer">
-<meta property="og:description" content="Posters, product visuals and websites that get noticed.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://portfoliokhant.vercel.app/iphone.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236EC1F2'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial Black,Arial' font-weight='900' text-anchor='middle' fill='%230E1A2B'%3EKZ%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f7f4">
+<title>Khant Kyaw Za — Graphic Designer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#F1F5F9;--surface:#FFFFFF;--ink:#0E1A2B;--muted:#4A5A70;--line:#D3DCE6;--accent:#6EC1F2;--on-accent:#0E1A2B;
---display:"Unbounded","Arial Black","Helvetica Neue",Arial,sans-serif;--body:"Figtree","Helvetica Neue",Arial,sans-serif;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1220;--surface:#121D30;--ink:#EAF1FA;--muted:#9FB0C6;--line:#26344A;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0A1220;--surface:#121D30;--ink:#EAF1FA;--muted:#9FB0C6;--line:#26344A;color-scheme:dark}
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
-*,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
-.wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);z-index:6}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{font-family:var(--display);font-weight:700;font-size:.95rem;text-decoration:none;letter-spacing:-.01em}
-nav{display:flex;gap:1.5rem}
-nav a{text-decoration:none;font-weight:500;padding:.25rem 0;border-bottom:2px solid transparent}
-nav a:hover{border-color:var(--accent)}
-.stage{position:relative;overflow:hidden}
-.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;animation:drift 14s ease-in-out infinite alternate;pointer-events:none}
-.b1{width:420px;height:420px;background:var(--accent);left:-120px;top:-60px}
-.b2{width:360px;height:360px;background:#9BD24A;right:8%;top:10%;opacity:.38;animation-delay:-5s}
-.b3{width:300px;height:300px;background:#FDEB8A;right:-80px;bottom:-60px;opacity:.5;animation-delay:-9s}
-@keyframes drift{to{transform:translate(50px,36px) scale(1.12)}}
-.hero{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:clamp(3rem,8vw,6rem) 0 clamp(3rem,6vw,5rem)}
-h1{font-family:var(--display);font-weight:900;font-size:clamp(2.2rem,5.4vw,4.7rem);line-height:1.04;letter-spacing:-.035em;margin:0;max-width:13ch}
-.js h1 .w{display:inline-block;animation:rise .85s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*70ms)}
-@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-.hero p{max-width:56ch;color:var(--muted);font-size:1.2rem;margin:1.75rem 0 0}
-.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
-.btn{display:inline-block;text-decoration:none;font-weight:600;border-radius:999px;padding:.75rem 1.5rem;border:2px solid var(--ink)}
-.btn.main{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.btn:hover{transform:translateY(-2px)}
-.btn{transition:transform .2s}
-.work{padding-bottom:5rem}
-.work h2,.edu h2,.contact h2{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,4vw,2.8rem);line-height:1.1;letter-spacing:-.025em;margin:0 0 1.5rem}
-.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 2rem}
-.chip{font:500 1rem var(--body);background:transparent;color:var(--ink);border:2px solid var(--line);border-radius:999px;padding:.45rem 1.1rem;cursor:pointer}
-.chip:hover{border-color:var(--accent)}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.grid{display:grid;grid-template-columns:repeat(var(--n,2),minmax(0,1fr));gap:1.5rem;align-items:start}
-.col{display:flex;flex-direction:column;gap:1.5rem;min-width:0}
-.card{margin:0;display:block;width:100%;text-align:left;background:none;border:0;padding:0;cursor:zoom-in;color:inherit;font:inherit}
-.card[hidden]{display:none}
-.mat{display:block;overflow:hidden;border-radius:6px;background:var(--m)}
-.mat img{display:block;width:100%;height:auto}
-.cap{display:flex;justify-content:space-between;gap:1rem;padding:.8rem .1rem 0}
-.cap b{font-weight:600}
-.cap span{color:var(--muted);text-align:right}
-.collage{pointer-events:none;position:relative;aspect-ratio:1/1.02;max-width:560px;width:100%;justify-self:end}
-.collage img.p{position:absolute;border-radius:10px;box-shadow:0 22px 50px rgba(14,26,43,.28);translate:calc(var(--mx,0)*var(--d)*1px) calc(var(--my,0)*var(--d)*1px);animation:fl 7s ease-in-out infinite;transition:translate .25s ease-out}
-.c1{width:46%;left:28%;top:0;--r:4deg;--d:18;z-index:2}
-.c2{width:41%;left:0;top:22%;--r:-8deg;--d:-12;animation-delay:-2s!important}
-.c3{width:41%;right:0;bottom:0;--r:7deg;--d:26;z-index:3;animation-delay:-4s!important}
-@keyframes fl{0%,100%{transform:rotate(var(--r)) translateY(0)}50%{transform:rotate(var(--r)) translateY(-14px)}}
-.sp{position:absolute;width:21%;height:auto;animation:fl2 5s ease-in-out infinite;pointer-events:none}
-.sp.l{left:-9%;bottom:6%}.sp.r{right:-6%;top:6%;animation-delay:-2.5s}
-@keyframes fl2{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sp.l{filter:brightness(2) saturate(.9)}}
-:root[data-theme="dark"] .sp.l{filter:brightness(2) saturate(.9)}
-.mqw{overflow:hidden;padding:1.4rem 0 2.2rem}
-.marq{background:var(--ink);color:var(--bg);transform:rotate(-1.4deg) scale(1.04);padding:.9rem 0;overflow:hidden}
-.trk{display:flex;width:max-content;animation:mq 30s linear infinite}
-.trk span{font:700 clamp(1.1rem,2.3vw,1.7rem) var(--display);letter-spacing:-.01em;white-space:nowrap;padding:0 1.4rem;display:inline-flex;align-items:center;gap:2.8rem}
-.trk span::after{content:"";width:.7em;height:.7em;border-radius:50%;background:var(--accent)}
-@keyframes mq{to{transform:translateX(-50%)}}
-.prog{position:fixed;top:env(safe-area-inset-top,0px);left:0;width:100%;height:3px;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:7}
-html::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:8;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
-.js .rv{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--dl,0s)}
-.js .rv.in{opacity:1;transform:none}
-.mat{position:relative;transition:transform .3s ease-out,box-shadow .3s}
-.mat::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.38) 50%,transparent 62%);background-size:260% 100%;background-position:140% 0;transition:background-position .9s ease}
-.card:hover .mat::after{background-position:-40% 0}
-.card:hover .mat,.card:focus-visible .mat{transform:translateY(-6px);box-shadow:0 26px 50px -18px rgba(14,26,43,.5)}
-.skills li{transition:background .2s,color .2s,transform .2s}
-.skills li:hover{background:var(--on-accent);color:var(--accent);transform:translateY(-3px)}
-.mewrap{position:relative}
-.mewrap::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:3px solid var(--on-accent);border-radius:16px}
-.badge{position:absolute;left:-2.6rem;top:1.4rem;width:112px;height:112px;z-index:2}
-.badge .spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.me img{filter:drop-shadow(0 12px 18px rgba(40,0,6,.35))}
-@media (max-width:900px){.hero{grid-template-columns:1fr}.collage{justify-self:center;max-width:460px}.badge{left:-.6rem;width:92px;height:92px}}
-.band{background:var(--accent);color:var(--on-accent);padding:clamp(3rem,7vw,5.5rem) 0}
-.band h2{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,4vw,2.8rem);line-height:1.1;letter-spacing:-.025em;margin:0 0 1.25rem;max-width:20ch}
-.band p{max-width:58ch;margin:0 0 1rem;font-size:1.15rem}
-.skills{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.75rem 0 0;padding:0;list-style:none}
-.skills li{border:2px solid var(--on-accent);border-radius:999px;padding:.35rem 1rem;font-weight:500}
-.about{display:grid;grid-template-columns:1fr minmax(240px,340px);gap:clamp(2rem,5vw,4.5rem);align-items:end}
-.me{position:relative;z-index:1;margin:0;background:radial-gradient(circle at 50% 30%,#E8404E 0,#C1121F 52%,#8F0C17 100%);border-radius:16px;aspect-ratio:3/4;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;padding-top:1.4rem}
-.me img{display:block;height:100%;width:auto;max-width:100%;object-fit:contain;object-position:bottom}
-.edu{padding:clamp(3rem,7vw,5.5rem) 0 0}
-.tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.tl li{display:grid;grid-template-columns:120px 8rem 1fr;gap:1.25rem;align-items:center;padding:1.4rem 0;border-bottom:1px solid var(--line)}
-.logo{width:120px;height:80px;justify-self:start;border-radius:12px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;padding:8px;overflow:hidden}
-.logo img{width:100%;height:100%;object-fit:contain}
-.logo .mono{display:none;font:700 1rem var(--display);color:#0E1A2B}
-.logo.nologo .mono{display:block}
-.tl time{font-weight:600;color:var(--muted)}
-.tl b{display:block;font-family:var(--display);font-weight:500;font-size:1.15rem;letter-spacing:-.01em;line-height:1.3}
-.tl span{color:var(--muted)}
-.certs{color:var(--muted);margin:1.25rem 0 0;max-width:60ch}
-.contact{padding:clamp(3rem,7vw,5.5rem) 0}
-.contact p{max-width:52ch;color:var(--muted);margin:0}
-.contact .links{display:flex;flex-wrap:wrap;gap:.75rem 2rem;margin-top:1.5rem;color:var(--ink);font-weight:600;font-size:1.15rem}
-.contact .links a{text-underline-offset:4px;text-decoration-thickness:2px;text-decoration-color:var(--accent)}
-footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font-size:.95rem}
-dialog{border:0;padding:0;background:transparent;overflow:visible;max-width:none;max-height:none;margin:auto}
-dialog::backdrop{background:rgba(5,10,20,.86)}
-dialog img{display:block;width:auto;height:auto;max-width:min(94vw,1100px);max-height:86vh;border-radius:6px}
-.close{position:absolute;top:-2.6rem;right:0;background:var(--accent);color:var(--on-accent);border:0;border-radius:999px;padding:.4rem 1.1rem;font:600 1rem var(--body);cursor:pointer}
-@media (max-width:760px){.about{grid-template-columns:1fr}.me{max-width:320px}nav{gap:1rem}.cap{flex-direction:column;gap:0}.cap span{text-align:left}.tl li{grid-template-columns:1fr;gap:.5rem;align-items:start}.logo{width:104px;height:72px}}
-@media (max-width:520px){.brand{font-size:.78rem;white-space:nowrap}nav{gap:.7rem}nav a{font-size:.88rem}}
-@media (prefers-reduced-motion:reduce){.js h1 .w,.blob,.collage img.p,.sp,.trk,.badge .spin{animation:none}.js .rv{opacity:1;transform:none;transition:none}.mat img,.btn,.mat{transition:none}html{scroll-behavior:auto}}
-</style>
-<script>document.documentElement.classList.add("js")</script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-<div class="prog" id="prog"></div>
-<header><div class="wrap"><a class="brand" href="#top">Khant Kyaw Za</a><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div></header>
-<main id="top">
-<div class="stage"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
-<section class="hero wrap"><div class="copy"><h1>Posters, product visuals and websites that get noticed.</h1>
-<p>I’m Khant Kyaw Za, a computing and AI graduate who designs brands and builds websites. I turn ideas into clear, memorable work, from logos and print to full-stack web apps.</p>
-<div class="cta"><a class="btn main" href="#work">View my work</a><a class="btn" href="#contact">Get in touch</a></div></div>
-<div class="collage" aria-hidden="true">
-<img class="p c2" src="/matcha.jpg" alt="">
-<img class="p c1" src="/iphone.jpg" alt="">
-<img class="p c3" src="/doomsburger.jpg" alt="">
-<img class="sp l" src="/splash_left_brown.png" alt="">
-<img class="sp r" src="/splash_right_green.png" alt="">
-</div></section></div>
-<div class="mqw"><div class="marq" aria-hidden="true"><div class="trk"><span>Posters</span><span>Product visuals</span><span>Brand identity</span><span>Websites</span><span>Social content</span><span>Subtitles</span><span>Posters</span><span>Product visuals</span><span>Brand identity</span><span>Websites</span><span>Social content</span><span>Subtitles</span></div></div></div>
-<section class="work wrap" id="work" aria-label="Selected work">
-<h2>Selected work</h2>
-<div class="filters" role="group" aria-label="Filter by category">
-<button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
-<button class="chip" type="button" data-f="food" aria-pressed="false">Food and drink</button>
-<button class="chip" type="button" data-f="tech" aria-pressed="false">Tech</button>
-<button class="chip" type="button" data-f="fashion" aria-pressed="false">Fashion and beauty</button>
-</div>
-<div class="grid">
-<button class="card" data-c="tech"><span class="mat" style="--m:#24508a"><img src="/iphone.jpg" width="1500" height="2000" alt="iPhone 18 Pro poster concept: a difference you feel everyday" loading="lazy"></span><span class="cap"><b>iPhone 18 Pro</b><span>Poster concept</span></span></button>
-<button class="card" data-c="food"><span class="mat" style="--m:#0b2f28"><img src="/doomsburger.jpg" width="896" height="1195" alt="Avengers Doomsday and KFC Doomsburger poster concept" loading="lazy"></span><span class="cap"><b>Avengers × KFC Doomsburger</b><span>Poster concept</span></span></button>
-<button class="card" data-c="fashion"><span class="mat" style="--m:#8fd3f7"><img src="/adidas-messi.jpg" width="1080" height="1080" alt="Adidas × Messi Grab the Greatness ad concept" loading="lazy"></span><span class="cap"><b>Adidas × Messi, Grab the Greatness</b><span>Product ad concept</span></span></button>
-<button class="card" data-c="food"><span class="mat" style="--m:#68b730"><img src="/matcha.jpg" width="1500" height="2000" alt="Matcha latte poster, I love you so matcha" loading="lazy"></span><span class="cap"><b>I love you so matcha</b><span>Poster</span></span></button>
-<button class="card" data-c="fashion"><span class="mat" style="--m:#cfe6f5"><img src="/ysl.jpg" width="1500" height="1071" alt="Yves Saint Laurent Y Eau de Parfum key visual concept" loading="lazy"></span><span class="cap"><b>Yves Saint Laurent, Y Eau de Parfum</b><span>Key visual concept</span></span></button>
-<button class="card" data-c="food"><span class="mat" style="--m:#1d52b8"><img src="/drinks.jpg" width="1414" height="2000" alt="Coca-Cola, Pepsi and Monster can poster series" loading="lazy"></span><span class="cap"><b>Coca-Cola, Pepsi, Monster</b><span>Can poster series</span></span></button>
-</div>
-</section>
-<section class="band" id="about"><div class="wrap about"><div class="txt">
-<h2>Detail-oriented and ready to build.</h2>
-<p>I graduated in 2026 with a BSc (Hons) in Applied Computing and Artificial Intelligence from the University of Hertfordshire. I care about clean code, thoughtful design and solving real problems.</p>
-<p>I work at Lahpet in Covent Garden as a bartender, server and graphic designer, and I freelance in web development, social media content and English–Burmese subtitling. That mix lets me design with real users in mind.</p>
-<ul class="skills"><li>Photoshop</li><li>Illustrator</li><li>Premiere Pro</li><li>After Effects</li><li>Figma</li><li>Canva</li><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>WordPress</li></ul>
-</div>
-<div class="mewrap"><svg class="badge" viewBox="0 0 120 120" role="img" aria-label="Open to work, London"><defs><path id="cp" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs><circle cx="60" cy="60" r="58" fill="#0E1A2B"/><g class="spin"><text font-size="12" font-weight="700" fill="#6EC1F2" font-family="Figtree,Arial,sans-serif"><textPath href="#cp" textLength="278" lengthAdjust="spacing">OPEN TO WORK • LONDON • </textPath></text></g><circle cx="60" cy="60" r="12" fill="#C1121F"/></svg>
-<figure class="me"><img src="/khant.png" width="626" height="1040" alt="Portrait of Khant Kyaw Za" loading="lazy"></figure></div>
-</div></section>
-<section class="edu wrap" id="education">
-<h2>Education</h2>
-<ol class="tl">
-<li><div class="logo"><img src="/hertfordshire.png" alt="University of Hertfordshire logo" onerror="this.parentNode.classList.add('nologo');this.remove()"><span class="mono">UH</span></div><time>Jul 2026</time><div><b>BSc (Hons) Applied Computing and AI</b><span>University of Hertfordshire, United Kingdom</span></div></li>
-<li><div class="logo"><img src="/tmc.png" alt="TMC Academy logo" onerror="this.parentNode.classList.add('nologo');this.remove()"><span class="mono">TMC</span></div><time>Mar 2025</time><div><b>Diploma in Infocom Technology</b><span>TMC Academy, Singapore</span></div></li>
-</ol>
-<p class="certs">Also certified: Barista, Basics of AI and Python (Simbolo Academy), Retail Operations and Customer Service.</p>
-</section>
-<section class="contact wrap" id="contact">
-<h2>Have a project in mind?</h2>
-<p>I’m open to design and front-end roles in London, and I take freelance work remotely: posters, social content, websites and subtitle translation.</p>
-<p class="links"><a href="mailto:khantkyawza.htd2020@gmail.com">khantkyawza.htd2020@gmail.com</a><a href="https://www.linkedin.com/in/khant-kyaw-za5aa290273" rel="noopener">LinkedIn</a></p>
-</section>
+<header class="site-header">
+ <div class="shell nav">
+  <a class="wordmark" href="#home" aria-label="Khant home"><img class="mark" src="profile.webp" alt=""> KHANT</a>
+  <nav aria-label="Main navigation"><a href="#about">About me</a><a href="#work">Portfolio</a><a href="#logofolio">Logofolio</a><a href="#services">Services</a></nav>
+  <div class="nav-end"><time id="clock"></time><a class="pill" href="#contact"><i></i> Let’s work</a></div>
+ </div>
+</header>
+<main id="landing">
+ <section id="home" class="hero shell">
+  <h1 class="sr-only">Khant Kyaw Za, graphic designer</h1>
+  <canvas id="dots" aria-hidden="true"></canvas>
+  <div class="hero-caption"><span>Graphic designer &amp; developer</span><span>London, UK</span></div>
+ </section>
+ <section id="work" class="shell work">
+  <div class="section-label"><span><i></i> Selected work</span><span id="work-count"></span></div>
+  <div class="grid" id="projects"></div>
+  
+ </section>
+ <section id="logofolio" class="band"><div class="shell logo-section">
+<div class="section-label"><span><i></i> Visual identity</span><span>Logofolio</span></div>
+<h2>Logo<em>folio</em></h2><p>Identity marks and wordmarks from my design work. Select a logo to view it larger.</p>
+<div class="logo-grid" id="logo-grid"></div></div></section>
+<dialog id="logo-dialog" aria-label="Logo preview"><img id="logo-large" alt=""><div><strong id="logo-name"></strong><button class="pill" id="logo-close" type="button">Close</button></div></dialog>
+<section id="about" class="band">
+  <div class="shell about">
+   <div class="section-label"><span><i></i> About me</span><span>01</span></div>
+   <div class="about-body"><div class="profile-photo"><img src="profile.webp" alt="Khant Kyaw Za" loading="lazy"></div><div>
+   <h2>I’m Khant, a graphic designer with a passion for <em>bold visuals</em> and thoughtful digital experiences.</h2>
+   <p>I create posters, brand visuals and promotional designs, with a background in applied computing and web development. I’m based in London.</p>
+   <div class="tags"><span>Graphic design</span><span>Typography</span><span>Brand identity</span><span>Web design</span></div>
+   </div></div>
+  </div>
+ </section>
+ <section id="services" class="shell services">
+  <div class="section-label"><span><i></i> What I offer</span><span>02</span></div>
+  <h2>Design <em>services</em></h2>
+  <div class="service"><b>01</b><div><h3>Graphic design</h3><p>Campaign visuals, posters and promotional artwork.</p></div><span>↗</span></div>
+  <div class="service"><b>02</b><div><h3>Brand visuals</h3><p>Identity concepts, typography and branded materials.</p></div><span>↗</span></div>
+  <div class="service"><b>03</b><div><h3>Digital design</h3><p>Responsive web layouts and visual content for digital platforms.</p></div><span>↗</span></div>
+ </section>
+ <section id="contact" class="band"><div class="shell contact">
+  <div class="section-label"><span><i></i> Get in touch</span><span>03</span></div>
+  <h2>Let’s create<br>something <em>together.</em></h2>
+  <p>For design projects and opportunities, get in touch by email.</p>
+  <a class="dark-pill" href="mailto:khantkyawza.htd2020@gmail.com">Email me ↗</a>
+ </div></section>
 </main>
-<footer><div class="wrap">© 2026 Khant Kyaw Za. Brand names in the concept pieces belong to their owners.</div></footer>
-<dialog id="lb" aria-label="Enlarged image"><button class="close" type="button" id="x">Close</button><img id="big" alt=""></dialog>
-<script>
-(function(){
-  var grid=document.querySelector('.grid'),all=[].slice.call(grid.querySelectorAll('.card')),mq=matchMedia('(max-width:760px)');
-  function layout(){
-    var n=mq.matches?1:2,cols=[],hs=[];grid.style.setProperty('--n',n);
-    while(grid.firstChild)grid.removeChild(grid.firstChild);
-    for(var i=0;i<n;i++){var c=document.createElement('div');c.className='col';grid.appendChild(c);cols.push(c);hs.push(0);}
-    all.forEach(function(card){if(card.hidden)return;var im=card.querySelector('img'),r=im.getAttribute('height')/im.getAttribute('width')+.14,k=hs.indexOf(Math.min.apply(null,hs));cols[k].appendChild(card);hs[k]+=r;});
-  }
-  layout();if(mq.addEventListener)mq.addEventListener('change',layout);
-  var de=document.documentElement,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  var h1=document.querySelector('h1');
-  if(h1&&!rm){h1.setAttribute('aria-label',h1.textContent);h1.innerHTML=h1.textContent.trim().split(/\s+/).map(function(w,i){return '<span class="w" aria-hidden="true" style="--i:'+i+'">'+w+'</span> ';}).join('');}
-  var prog=document.getElementById('prog'),tk=false;
-  function onS(){var m=de.scrollHeight-innerHeight;prog.style.transform='scaleX('+(m>0?Math.min(scrollY/m,1):0)+')';tk=false;}
-  addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(onS);}},{passive:true});onS();
-  var rv=[].slice.call(document.querySelectorAll('.card,.work h2,.filters,.band .txt,.mewrap,.tl li,.certs,.contact>*'));
-  rv.forEach(function(e,i){e.classList.add('rv');e.style.setProperty('--dl',((i%3)*0.09)+'s');});
-  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});rv.forEach(function(e){io.observe(e);});}else{rv.forEach(function(e){e.classList.add('in');});}
-  if(matchMedia('(hover:hover)').matches&&!rm){
-    var col=document.querySelector('.collage'),st=document.querySelector('.stage');
-    st.addEventListener('pointermove',function(e){var r=st.getBoundingClientRect();col.style.setProperty('--mx',((e.clientX-r.left)/r.width-.5).toFixed(3));col.style.setProperty('--my',((e.clientY-r.top)/r.height-.5).toFixed(3));});
-  }
-  var d=document.getElementById('lb'),big=document.getElementById('big');
-  var cards=[].slice.call(document.querySelectorAll('.card'));
-  cards.forEach(function(c){c.addEventListener('click',function(){c.querySelector('.mat').style.transform='';var i=c.querySelector('img');big.src=i.src;big.alt=i.alt;if(d.showModal)d.showModal();});});
-  document.getElementById('x').addEventListener('click',function(){d.close();});
-  d.addEventListener('click',function(e){if(e.target===d)d.close();});
-  var chips=[].slice.call(document.querySelectorAll('.chip'));
-  chips.forEach(function(b){b.addEventListener('click',function(){
-    chips.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false');});
-    cards.forEach(function(c){c.hidden=!(b.dataset.f==='all'||c.dataset.c===b.dataset.f);});layout();
-  });});
-})();
-</script>
+<main id="collection" class="shell detail" hidden>
+ <a class="pill" href="#work">← All categories</a>
+ <h1 id="collection-title"></h1>
+ <div class="detail-label"><span>Collection</span><span id="collection-count"></span></div>
+ <div class="grid" id="collection-grid"></div>
+</main>
+<main id="detail" class="shell detail" hidden>
+ <a class="pill" id="detail-back" href="#work">← Back to collection</a>
+ <h1>Work details</h1>
+ <div class="detail-label"><span id="detail-category"></span><span id="detail-number"></span></div>
+ <div class="detail-image"><img id="detail-img" alt=""></div>
+ <div class="detail-info"><div><div class="section-label"><span><i></i> Project overview</span></div><h2 id="detail-title"></h2></div><p id="detail-copy"></p></div>
+ <a id="next-project" class="dark-pill" href="#work">Next project ↗</a>
+</main>
+<footer class="shell footer"><a class="wordmark" href="#home"><img class="mark" src="profile.webp" alt=""> KHANT</a><span>Khant Kyaw Za · London</span><a href="#home">Back to top ↑</a></footer>
+<script src="site.js?v=3"></script>
 </body>
 </html>
